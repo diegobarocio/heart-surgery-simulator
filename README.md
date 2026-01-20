@@ -1,16 +1,38 @@
-# React + Vite
+# Heart Surgery Simulator 🫀
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Interactive heart surgery simulator built with React, Vite and Antigravity.
 
-Currently, two official plugins are available:
+This project is a high-fidelity 2D medical simulation designed for medical students to practice the logical flow of a cardiac surgery in a safe, guided environment.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🎯 Purpose
+- Simulate a simplified cardiac surgery procedure
+- Guide the user step-by-step through surgical phases
+- Provide visual feedback and vitals monitoring
+- Focus on clarity and educational value, not realism overload
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🧠 Key Features
+- Layer-based patient view (skin, sternum, heart)
+- Interactive surgical tools (scalpel, saw, retractors, sutures)
+- Real-time vitals monitor (ECG, blood pressure, oxygen)
+- State-driven surgical flow using React Context
+- Dark medical UI inspired by real operating rooms
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠 Tech Stack
+- React
+- Vite
+- Vanilla CSS (custom medical theme)
+- SVG-based interactions
+- Antigravity (AI-assisted development)
+
+---
+
+## ▶️ Run Locally
+```bash
+npm install
+npm run dev
